@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--  HW add media query -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Second card</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        .container{
+            width: 100vw;
+            height: 100vh;
+            background-color: #8BC6EC;
+            background-image: linear-gradient(135deg, #8BC6EC 0%, #9599E2 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .card{
+            width:400px;
+            height: 600px;
+            border-radius: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 25px;
+            background-color: white;
+         
+        }
+
+        .card img{
+            width: 100%;
+            height: 200px;
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+        }
+        .textBox{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            width: 75%;
+            text-align: center;
+        }
+        #amountBox{
+            width: 80%;
+            height: 10%;
+            background:#8BC6EC;
+            border-radius: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-right: 20px;
+            padding-left:20px ;
+        }
+
+        
+        .leftBox{
+            /* width: fit-content; */
+            height: 100%;
+            display: flex;
+            gap: 15px;
+            align-items: center;
+
+        }
+
+        .imgBox img{
+            width: 2.5rem;
+            height: 3rem;
+
+        }
+
+        .rightBox{
+
+        }
+        #paymentButton{
+            width: 80%;
+            height: 10%;
+            background-color: rgba(0, 0, 255, 0.371);
+            color: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.19), 0 6px 6px rgba(0,0,0,0.23);
+
+        }
+
+        .cancleBox{
+            text-decoration: none;
+            color: rgb(46, 43, 43);
+            font-weight: bold;
+            font-size: large;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <img src="icon.jpg" />
+    
+
+            <div class="textBox">
+                 <h2>Order summary</h2>
+
+               <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Quae, officiis autem accusantium id culpa eveniet explicabo
+                </p>
+               
+            </div>
+            <div id="amountBox">
+                <div class="leftBox">
+                    <div class="imgBox">
+                        <img src="music1.png" />
+                    </div>
+                    <div id="textAmountBox">
+                        <p>Amount</p>
+                        <p>$99.9</p>
+                    </div>
+                </div>
+
+                <div class="rightBox">
+                    <a href="#">Change
+                    </a>
+                </div>
+            </div>
+
+             <button id="paymentButton">
+                  <p>proceed to pay</p>
+             </button>
+
+            <div class="cancleBox">
+                <a href="#"> Canle Order</a>
+            </div>        
+        </div>
+
+    </div>
+</body>
+</html>
